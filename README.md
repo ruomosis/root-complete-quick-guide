@@ -1,15 +1,18 @@
-# Root – The Complete Quick Guide
+<div align="center">
+   <h1>Root – The Complete Quick Guide</h1>
+</div>
 
-All the official **"Learning to Play"** guides for [Root](https://ledergames.com/pages/root) and its expansions,
-collected into **one PDF per language**, with a new cover, a clickable table of contents and bookmarks.
-Ready for double-sided printing.
+<div align="center">
+  <img src="https://github.com/ruomosis/root-complete-quick-guide/releases/latest/download/cover-preview.jpg" alt="Cover">
 
-![Cover](https://github.com/ruomosis/root-complete-quick-guide/releases/latest/download/cover-preview.jpg)
-
-> **Unofficial fan project.** Not affiliated with or endorsed by Leder Games or its publishing partners.
-> See [NOTICE.md](NOTICE.md).
+   All the official **"Learning to Play"** guides for [Root](https://ledergames.com/pages/root) and its expansions,
+   collected into **one PDF per language**, with a new cover, a clickable table of contents and bookmarks.
+   Ready for double-sided printing.
+</div>
 
 ---
+> **Unofficial fan project.** Not affiliated with or endorsed by Leder Games or its publishing partners.
+> See [NOTICE.md](NOTICE.md).
 
 ## ⬇️ Download
 
