@@ -1,0 +1,51 @@
+{
+  "code": "it",
+  "language": "Italiano",
+  "version": "v1 - novembre 2026",
+  "title": "Root - Guida Rapida Completa",
+  "cover_title": ["Guida Rapida", "Completa"],
+  "cover_logo": "it",
+  "cover": "assets/covers/cover_it.pdf",
+  "background_from": "sources/it/ROOT_GUIDARAPIDA_FIUME.pdf",
+  "duplex": true,
+  "texts": {
+    "index_title": "Indice dei Contenuti",
+    "continued": "(segue)",
+    "note": "I numeri di pagina sono quelli stampati in ciascuna guida.",
+    "cover": "Copertina",
+    "subject": "Guide rapide di Root riunite"
+  },
+  "sections": [
+    {
+      "title": "Gioco Base",
+      "label": "Base",
+      "file": "sources/it/ROOT_GUIDARAPIDA_BASE.pdf",
+      "url": null
+    },
+    {
+      "title": "La Compagnia del Fiume",
+      "label": "Fiume",
+      "file": "sources/it/ROOT_GUIDARAPIDA_FIUME.pdf",
+      "url": null
+    },
+    {
+      "title": "Il Mondo Sotterraneo",
+      "label": "Sotterraneo",
+      "file": "sources/it/ROOT_MONDO-SOTTERRANEO.pdf",
+      "url": null
+    },
+    {
+      "title": "Predoni e Cavalieri",
+      "label": "Cavalieri",
+      "file": "sources/it/ROOT_GIUDARAPIDA_CAVALIERI.pdf",
+      "url": null
+    },
+    {
+      "title": "Homeland",
+      "label": "Homeland",
+      "file": "sources/en/Root_Homeland_Learn_to_Play.pdf",
+      "note": "in inglese",
+      "url": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Homeland_Learn_to_Play.pdf?v=1774903948"
+    }
+  ]
+}

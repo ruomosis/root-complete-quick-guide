@@ -1,0 +1,72 @@
+name: "➕ Add a language"
+description: Share a finished quick guide in your language, or ask me to build one.
+title: "[Language] "
+labels: ["new language"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! 🦊 No technical skills needed: just fill in what you can.
+        Full guide: [docs/ADD_YOUR_LANGUAGE.md](../blob/main/docs/ADD_YOUR_LANGUAGE.md)
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: The name of the language, in that language.
+      placeholder: "e.g. Español, Deutsch, Français, Polski"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: How do you want to contribute?
+      options:
+        - "I have a finished PDF (publish it as it is)"
+        - "Please build it for me (I give you the guides and a few translations)"
+    validations:
+      required: true
+  - type: textarea
+    id: pdf
+    attributes:
+      label: "Option A: your PDF"
+      description: Drag and drop the PDF here. If it is too big, paste a link (Google Drive, Dropbox, WeTransfer…).
+  - type: textarea
+    id: guides
+    attributes:
+      label: "Option B: official guides in your language"
+      description: One line per expansion, in the order you want. Paste a link, or drag the PDF here.
+      placeholder: |
+        Base game: https://…
+        Riverfolk: https://…
+        Underworld: not available in my language, use English
+  - type: textarea
+    id: cover
+    attributes:
+      label: "Option B: cover title (two short lines)"
+      placeholder: |
+        Guía Rápida
+        Completa
+  - type: textarea
+    id: texts
+    attributes:
+      label: "Option B: table of contents texts"
+      description: Translate these four phrases.
+      value: |
+        Table of Contents =
+        (continued) =
+        Page numbers are those printed in each guide. =
+        Cover =
+  - type: textarea
+    id: names
+    attributes:
+      label: "Option B: expansion names in your edition"
+      placeholder: |
+        Base Game = Juego Base
+        The Riverfolk Expansion = …
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before sending
+      options:
+        - label: The guides come from official sources and the rules are not changed.
+          required: true

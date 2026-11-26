@@ -1,0 +1,28 @@
+{
+  "_help": "Copy this file to languages/<code>.json (e.g. es.json) and translate the texts. See docs/ADD_YOUR_LANGUAGE.md",
+  "code": "xx",
+  "language": "Native name of the language",
+  "version": "v1 - <month> <year>",
+  "title": "Root - <title in your language>",
+  "cover_title": ["<first line>", "<second line>"],
+  "cover_logo": "blank",
+  "cover": "assets/covers/cover_xx.pdf",
+  "background_from": "sources/xx/<any guide>.pdf",
+  "duplex": true,
+  "texts": {
+    "index_title": "Table of Contents",
+    "continued": "(continued)",
+    "note": "Page numbers are those printed in each guide.",
+    "cover": "Cover",
+    "subject": "Root quick guides, collected"
+  },
+  "sections": [
+    {
+      "title": "Base Game",
+      "label": "Base",
+      "file": "sources/xx/<base guide>.pdf",
+      "url": "<official download link, if any>"
+    }
+  ],
+  "prebuilt": null
+}

@@ -1,0 +1,18 @@
+name: "🐞 Report a problem"
+description: A wrong page number, a broken link, a typo, a printing issue…
+labels: ["problem"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Which file?
+      placeholder: "e.g. Root_Quick_Guide_EN.pdf, version v1"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Tell me the page and what you expected. Screenshots are welcome (drag them here).
+    validations:
+      required: true

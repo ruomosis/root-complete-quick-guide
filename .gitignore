@@ -1,0 +1,9 @@
+# Official material and generated files: never in Git (see docs/MAINTAINERS.md)
+sources/
+assets/
+dist/
+cache/
+models/
+__pycache__/
+*.pyc
+.DS_Store

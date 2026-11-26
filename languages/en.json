@@ -1,0 +1,50 @@
+{
+  "code": "en",
+  "language": "English",
+  "version": "v1 - November 2026",
+  "title": "Root - The Complete Quick Guide",
+  "cover_title": ["The Complete", "Quick Guide"],
+  "cover_logo": "en",
+  "cover": "assets/covers/cover_en.pdf",
+  "background_from": "sources/en/Root_Riverfolk_Learn_to_Play.pdf",
+  "duplex": true,
+  "texts": {
+    "index_title": "Table of Contents",
+    "continued": "(continued)",
+    "note": "Page numbers are those printed in each guide.",
+    "cover": "Cover",
+    "subject": "Root Learning to Play guides, collected"
+  },
+  "sections": [
+    {
+      "title": "Base Game",
+      "label": "Base",
+      "file": "sources/en/Root_Base_Learn_to_Play.pdf",
+      "url": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Base_Learn_to_Play_web_Oct_15_2020.pdf?v=1603389572"
+    },
+    {
+      "title": "The Riverfolk Expansion",
+      "label": "Riverfolk",
+      "file": "sources/en/Root_Riverfolk_Learn_to_Play.pdf",
+      "url": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Riverfolk_Learn_to_Play_web_Oct_15_2020.pdf?v=1603138651"
+    },
+    {
+      "title": "The Underworld Expansion",
+      "label": "Underworld",
+      "file": "sources/en/Root_Underworld_Learn_to_Play.pdf",
+      "url": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Underworld_Learn_to_Play_web_Oct_15_2020.pdf?v=1603318118"
+    },
+    {
+      "title": "The Marauder Expansion",
+      "label": "Marauder",
+      "file": "sources/en/Root_Marauder_Learn_to_Play.pdf",
+      "url": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Marauder_Expansion_Learn_to_Play-compressed.pdf?v=1712168924"
+    },
+    {
+      "title": "The Homeland Expansion",
+      "label": "Homeland",
+      "file": "sources/en/Root_Homeland_Learn_to_Play.pdf",
+      "url": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Homeland_Learn_to_Play.pdf?v=1774903948"
+    }
+  ]
+}

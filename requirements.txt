@@ -1,0 +1,8 @@
+pymupdf
+pikepdf
+fonttools
+pillow
+numpy
+scipy
+onnx
+onnxruntime
